@@ -1,5 +1,3 @@
-## AirCnc Store Shape:
-
 ```js
 store = {
   session: {},
