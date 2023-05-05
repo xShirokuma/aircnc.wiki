@@ -1,4 +1,4 @@
-## AirBnb Store Shape:
+## AirCnc Store Shape:
 
 ```js
 store = {
